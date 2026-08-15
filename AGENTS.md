@@ -26,6 +26,14 @@ This repository is the [Meshtastic](https://meshtastic.org) firmware - a C++17 e
 
 This file (`AGENTS.md`) is a short pointer + quick reference for agents that don't read `.github/copilot-instructions.md` by default.
 
+## Local project context
+
+This checkout is also being used for a custom XIAO ESP32-S3 + Wio-SX1262 smart birdhouse build.
+
+**Before changing birdhouse-specific firmware, read [`BIRDHOUSE.md`](BIRDHOUSE.md).** It documents the current hardware, the MLX90614 `0x5A` address-collision workaround, the health-telemetry build/config changes, known-good telemetry behaviour, and outstanding PIR/power work.
+
+`BIRDHOUSE.md` is supplementary project context. Repository-wide rules in this file and `.github/copilot-instructions.md` remain authoritative.
+
 ## Quick command reference
 
 | Action                           | Command                                                                                                                                                               |
